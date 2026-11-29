@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<meta name="format-detection" content="telephone=no">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Iglesia Conquistando las Naciones | Bogotá, Barrio Calvo Sur</title>
 <meta name="description" content="Iglesia cristiana en Bogotá. Cultos presenciales y virtuales, vigilias y devocionales diarios. Calle 1c Sur # 8-52, Barrio Calvo Sur. ¡Visítanos!">
@@ -42,7 +43,7 @@ border:1px solid rgba(255,255,255,.15);border-radius:26px;box-shadow:inset 0 1px
 .borde.inf i:nth-child(2){background:linear-gradient(to top,rgba(10,20,48,.4),rgba(10,20,48,0))}
 
 /* encabezado */
-.top{position:fixed;top:0;left:0;right:0;z-index:41;display:flex;align-items:center;gap:10px;padding:calc(var(--sup) + 12px) 20px 0;pointer-events:none}
+.top{position:fixed;top:0;left:0;right:0;z-index:41;display:flex;align-items:center;justify-content:center;gap:10px;padding:calc(var(--sup) + 12px) 20px 0;pointer-events:none}
 .top img{width:34px;height:34px;border-radius:50%;object-fit:cover}
 .top b{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;font-weight:600}
 
@@ -69,12 +70,12 @@ transition:top .3s,bottom .3s,background .3s,box-shadow .3s,backdrop-filter .3s,
 
 .hero{position:relative;padding:0}
 .hero .foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
-.hero .wrap{position:relative;padding-top:calc(var(--sup) + 84px);padding-bottom:72px}
-.logo-hero{display:block;width:124px;height:124px;border-radius:50%;object-fit:cover;background:rgba(255,255,255,.08);border:2px solid rgba(224,185,95,.75);box-shadow:0 0 0 7px rgba(255,255,255,.08),0 16px 40px rgba(0,0,0,.4);margin-bottom:26px}
-.hero h1{font-size:clamp(2.8rem,10vw,5.4rem);max-width:12ch;margin-bottom:28px}
+.hero .wrap{text-align:center;position:relative;padding-top:calc(var(--sup) + 84px);padding-bottom:72px}
+.logo-hero{display:block;width:140px;height:140px;border-radius:50%;object-fit:contain;padding:15%;background:#fff;border:2px solid rgba(224,185,95,.75);box-shadow:0 0 0 7px rgba(255,255,255,.1),0 16px 40px rgba(0,0,0,.4);margin:0 auto 26px}
+.hero h1{font-size:clamp(2.8rem,10vw,5.4rem);max-width:12ch;margin:0 auto 28px}
 .hero p.l{margin:20px 0 30px;max-width:44ch;font-size:1.12rem;color:#dbe3f5}
-.acc{display:flex;gap:12px;flex-wrap:wrap}
-.versiculo{margin-top:36px;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--oro2)}
+.acc{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.versiculo{margin:36px auto 0;max-width:30ch;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--oro2)}
 
 .evgrid{display:grid;gap:18px}
 @media(min-width:700px){.evgrid{grid-template-columns:repeat(2,1fr)}}
@@ -117,7 +118,8 @@ transition:top .3s,bottom .3s,background .3s,box-shadow .3s,backdrop-filter .3s,
 .mapawrap{padding:8px}
 .mapa{border:0;width:100%;height:340px;border-radius:20px;background:#1a2a55;display:block}
 .dar{display:flex;gap:12px;flex-wrap:wrap}
-dialog{border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:24px;max-width:min(92vw,420px);text-align:center;background:#14264a;color:#fff}
+dialog{margin:auto;width:min(92vw,420px);max-height:90vh;overflow:auto;outline:none;border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:24px;text-align:center;background:#14264a;color:#fff}
+dialog:focus,dialog:focus-visible,dialog .num:focus{outline:none}
 dialog::backdrop{background:rgba(5,10,24,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
 dialog img{max-width:100%;border-radius:12px;margin-top:10px}
 dialog .num{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.4rem;color:var(--oro2);margin:8px 0 14px}
