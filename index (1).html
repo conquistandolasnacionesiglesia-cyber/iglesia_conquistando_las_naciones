@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Iglesia Conquistando las Naciones | Bogotá, Barrio Calvo Sur</title>
+<meta name="description" content="Iglesia cristiana en Bogotá. Cultos presenciales y virtuales, vigilias y devocionales diarios. Calle 1c Sur # 8-52, Barrio Calvo Sur. ¡Visítanos!">
+<meta property="og:title" content="Iglesia Conquistando las Naciones">
+<meta property="og:description" content="Cultos, vigilias y devocionales. Te esperamos en Bogotá o en línea.">
+<meta property="og:image" content="logo.jpg">
+<link rel="icon" href="logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#0a1430;--oro:#e0b95f;--oro2:#f3dca0;--txt:#f1f4fb;--suave:#b9c4dc;--pres:#187a50;--virt:#3b6fd0;--sup:env(safe-area-inset-top,0px);--inf:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;background:var(--noche)}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--txt);line-height:1.65;font-size:17px;background:linear-gradient(180deg,#0a1430,#112250 40%,#0a1430 75%,#101c40);overflow-x:hidden}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;letter-spacing:.01em}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+h2{font-size:clamp(2.1rem,6vw,3rem);margin-bottom:10px}
+.sub{color:var(--suave);margin-bottom:30px;max-width:56ch}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px}
+
+/* Liquid Glass: vidrio transparente, sin adornos */
+.glass{background:rgba(255,255,255,.07);-webkit-backdrop-filter:blur(20px) saturate(170%);backdrop-filter:blur(20px) saturate(170%);
+border:1px solid rgba(255,255,255,.15);border-radius:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.22),0 10px 34px rgba(3,8,24,.3)}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.glass,.bar .bg{background:rgba(24,40,82,.95)}}
+/* borde superior e inferior: el contenido se difumina al pasar bajo la barra de estado */
+.borde{position:fixed;left:0;right:0;z-index:40;pointer-events:none}
+.borde i{position:absolute;inset:0}
+.borde.sup{top:0;height:calc(var(--sup) + 92px)}
+.borde.sup i:nth-child(1){-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);-webkit-mask-image:linear-gradient(#000,transparent);mask-image:linear-gradient(#000,transparent)}
+.borde.sup i:nth-child(2){-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);-webkit-mask-image:linear-gradient(#000 20%,transparent 75%);mask-image:linear-gradient(#000 20%,transparent 75%)}
+.borde.sup i:nth-child(3){-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);-webkit-mask-image:linear-gradient(#000 25%,transparent 55%);mask-image:linear-gradient(#000 25%,transparent 55%)}
+.borde.sup i:nth-child(4){background:linear-gradient(rgba(10,20,48,.8),rgba(10,20,48,0))}
+.borde.inf{bottom:0;height:calc(var(--inf) + 120px)}
+.borde.inf i:nth-child(1){-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);-webkit-mask-image:linear-gradient(to top,#000 25%,transparent);mask-image:linear-gradient(to top,#000 25%,transparent)}
+.borde.inf i:nth-child(2){background:linear-gradient(to top,rgba(10,20,48,.4),rgba(10,20,48,0))}
+
+/* encabezado */
+.top{position:fixed;top:0;left:0;right:0;z-index:41;display:flex;align-items:center;justify-content:center;gap:10px;padding:calc(var(--sup) + 12px) 20px 0;pointer-events:none}
+.top img{width:34px;height:34px;border-radius:50%;object-fit:cover}
+.top b{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.25rem;font-weight:600}
+
+/* barra flotante tipo iPhone con lente */
+.bar{position:fixed;left:0;right:0;margin:0 auto;bottom:max(12px,var(--inf));z-index:50;width:min(calc(100% - 24px),460px);display:flex;gap:2px;padding:6px;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.bar .bg{position:absolute;inset:0;border-radius:999px;background:rgba(46,60,100,.1);-webkit-backdrop-filter:blur(12px) saturate(200%);backdrop-filter:blur(12px) saturate(200%);border:1px solid rgba(255,255,255,.2);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 34px rgba(0,0,0,.3)}
+.bar .lente{position:absolute;top:6px;bottom:6px;left:0;width:var(--w,20%);transform:translateX(var(--x,0));border-radius:999px;pointer-events:none;
+background:rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.3),inset 0 0 0 1px rgba(255,255,255,.12);
+-webkit-backdrop-filter:blur(0px) saturate(100%) brightness(1) contrast(1);backdrop-filter:blur(0px) saturate(100%) brightness(1) contrast(1);
+transition:transform .5s cubic-bezier(.3,1.35,.5,1),width .5s cubic-bezier(.3,1.35,.5,1),top .35s,bottom .35s,background .35s,box-shadow .35s,backdrop-filter .35s,-webkit-backdrop-filter .35s}
+.bar.arr .lente{top:-12px;bottom:-12px;
+background:radial-gradient(120% 90% at 50% 0%,rgba(255,255,255,.22),rgba(255,255,255,.04) 55%,rgba(255,255,255,.1));
+-webkit-backdrop-filter:blur(2px) saturate(150%) brightness(1.1) contrast(1.02);backdrop-filter:blur(2px) saturate(150%) brightness(1.1) contrast(1.02);
+box-shadow:inset 0 0 0 1px rgba(255,255,255,.4),inset 4px 0 6px -3px rgba(255,90,140,.6),inset -4px 0 6px -3px rgba(90,170,255,.6),inset 0 12px 14px -8px rgba(255,255,255,.6),inset 0 -12px 14px -8px rgba(255,255,255,.4),0 0 0 1px rgba(0,0,0,.4),0 12px 30px rgba(0,0,0,.45);
+transition:top .3s,bottom .3s,background .3s,box-shadow .3s,backdrop-filter .3s,-webkit-backdrop-filter .3s}
+.bar a{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0 7px;border-radius:999px;text-decoration:none;color:var(--suave);font-size:12px;font-weight:600;-webkit-tap-highlight-color:transparent;transition:color .25s,transform .4s cubic-bezier(.3,1.35,.5,1),filter .3s}
+.bar.arr a{transition:color .15s,transform .3s,filter .06s linear}
+.bar a.on{color:#fff;transform:scale(1.08)}
+.bar svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:1px solid transparent}
+.btn-oro{background:linear-gradient(180deg,var(--oro2),var(--oro));color:#1a1405}
+.btn-vidrio{color:#fff;border-color:rgba(255,255,255,.3);background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+
+.hero{position:relative;padding:0}
+.hero .foto{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.hero .wrap{text-align:center;position:relative;padding-top:calc(var(--sup) + 84px);padding-bottom:72px}
+.logo-hero{width:156px;height:156px;border-radius:50%;overflow:hidden;background:#fff;border:2px solid rgba(224,185,95,.75);box-shadow:0 0 0 7px rgba(255,255,255,.1),0 16px 40px rgba(0,0,0,.4);margin:0 auto 26px}
+.logo-hero img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(.84)}
+.hero h1{font-size:clamp(2.8rem,10vw,5.4rem);max-width:12ch;margin:0 auto 28px}
+.hero p.l{margin:20px 0 30px;max-width:44ch;font-size:1.12rem;color:#dbe3f5}
+.acc{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.versiculo{margin:36px auto 0;max-width:30ch;font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:1.25rem;color:var(--oro2)}
+
+.evgrid{display:grid;gap:18px}
+@media(min-width:700px){.evgrid{grid-template-columns:repeat(2,1fr)}}
+.ev{padding:28px;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.ev .fecha{color:var(--oro2);font-weight:700;text-transform:capitalize}
+.ev h3{font-size:1.9rem}.ev p{color:var(--suave);flex:1}
+.vacio{padding:34px 28px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between;grid-column:1/-1}
+.vacio h3{font-size:1.9rem;margin-bottom:6px}.vacio p{color:var(--suave);max-width:46ch}
+
+.dos{display:grid;gap:30px}
+@media(min-width:780px){.dos{grid-template-columns:1.1fr .9fr;align-items:center}}
+.creemos{list-style:none;padding:0}
+.creemos li{padding:9px 0 9px 26px;position:relative;border-top:1px solid rgba(255,255,255,.12)}
+.creemos li:first-child{border-top:0}
+.creemos li:before{content:"";position:absolute;left:2px;top:20px;width:8px;height:8px;transform:rotate(45deg);background:var(--oro)}
+.pastor{overflow:hidden;padding:10px}
+.pastor .img{aspect-ratio:4/3;border-radius:18px;overflow:hidden;background:rgba(255,255,255,.07);display:flex;align-items:center;justify-content:center;color:var(--suave);font-size:.9rem}
+.pastor img{width:100%;height:100%;object-fit:cover;display:block}
+.pastor .t{padding:16px 14px 8px}
+.pastor h3{font-size:1.5rem}.pastor p{color:var(--suave)}
+
+.leyenda{display:flex;gap:18px;margin-bottom:24px;font-size:.95rem;flex-wrap:wrap;color:var(--suave)}
+.tag{display:inline-block;padding:3px 12px;border-radius:999px;font-size:.78rem;font-weight:700;color:#fff;white-space:nowrap}
+.tag.p{background:var(--pres)}.tag.v{background:var(--virt)}
+.dias{display:grid;gap:16px}
+@media(min-width:700px){.dias{grid-template-columns:repeat(2,1fr)}}
+.dia{padding:22px 24px}
+.dia h3{font-size:1.6rem;margin-bottom:8px}
+.dia.dom{border-color:rgba(224,185,95,.6)}.dia.dom h3{color:var(--oro2)}
+.fila{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:9px 0;border-top:1px solid rgba(255,255,255,.12)}
+.fila:first-of-type{border-top:0}
+.fila span:first-child{font-weight:700}
+.fila small{display:block;font-weight:400;color:var(--suave)}
+
+.vivo .glass{text-align:center;padding:48px 24px}
+.vivo .sub{margin:0 auto 26px}
+.oracion .glass{padding:34px 28px;display:flex;gap:20px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.oracion p{color:var(--suave);max-width:46ch}
+.dir{margin-bottom:18px;color:var(--suave)}
+.mapawrap{padding:8px}
+.mapa{border:0;width:100%;height:340px;border-radius:20px;background:#1a2a55;display:block}
+.dar{display:flex;gap:12px;flex-wrap:wrap}
+dialog{margin:auto;width:min(92vw,420px);max-height:90vh;overflow:auto;outline:none;border:1px solid rgba(255,255,255,.25);border-radius:24px;padding:24px;text-align:center;background:#14264a;color:#fff}
+dialog:focus,dialog:focus-visible,dialog .num:focus{outline:none}
+dialog::backdrop{background:rgba(5,10,24,.7);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+dialog img{max-width:100%;border-radius:12px;margin-top:10px}
+dialog .num{font-family:"Cormorant Garamond",Georgia,serif;font-size:2.4rem;color:var(--oro2);margin:8px 0 14px}
+dialog .btn{margin-top:10px}
+footer{padding:48px 0 150px;color:var(--suave);font-size:.95rem;border-top:1px solid rgba(255,255,255,.1)}
+footer b{color:#fff}
+.redes,.soporte{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0 22px}
+footer a{color:#fff;text-underline-offset:4px}
+.wa{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:calc(max(12px,var(--inf)) + 82px);z-index:50;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(31,168,85,.55);-webkit-backdrop-filter:blur(18px) saturate(180%);backdrop-filter:blur(18px) saturate(180%);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 28px rgba(0,0,0,.35)}
+.wa svg{width:26px;height:26px;fill:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar a,.bar .lente{transition:none}}
+
+/* computador: efectos más livianos para que corra fluido */
+@media (hover:hover) and (pointer:fine){
+.glass{-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);background:rgba(255,255,255,.09);box-shadow:inset 0 1px 0 rgba(255,255,255,.2),0 6px 20px rgba(3,8,24,.25)}
+.borde.sup i:nth-child(2),.borde.sup i:nth-child(3),.borde.inf i:nth-child(1){display:none}
+.mapawrap{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(20,38,74,.7)}
+.btn-vidrio{-webkit-backdrop-filter:none;backdrop-filter:none}
+}
+</style>
+</head>
+<body>
+
+<div class="borde sup" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="borde inf" aria-hidden="true"><i></i><i></i></div>
+<div class="top"><b>Conquistando las Naciones</b></div>
+<nav class="bar" aria-label="Principal">
+  <span class="bg"></span><span class="lente"></span>
+  <a href="#inicio" class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8M5 10v10h5v-6h4v6h5V10"/></svg>Inicio</a>
+  <a href="#eventos"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Eventos</a>
+  <a href="#horarios"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Horarios</a>
+  <a href="#ubicacion"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.200 7-11a7 7 0 0 0-14 0c0 4.800 7 11 7 11z"/><circle cx="12" cy="10" r="2.500"/></svg>Ubicación</a>
+  <a href="#dar"><svg viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.500 4.500 0 0 1 8-2.800A4.500 4.500 0 0 1 20 9c0 6-8 11-8 11z"/></svg>Dar</a>
+</nav>
+
+<main>
+<!-- PORTADA: cambia portada.jpg por una foto real de la congregación -->
+<section class="hero" id="inicio">
+  <img class="foto" src="portada.jpg" alt="" onerror="this.remove()">
+  <div class="wrap">
+    <div class="logo-hero"><img src="logo.jpg" alt="Logo de la Iglesia Conquistando las Naciones" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://conquistandolasnacionesiglesia-cyber.github.io/iglesia_conquistando_las_naciones/logo.jpg'}else{this.parentNode.style.display='none'}"></div>
+    <h1>Una familia para conocer a Dios</h1>
+    <div class="acc">
+      <a class="btn btn-oro" href="#ubicacion">Cómo llegar</a>
+      <a class="btn btn-vidrio" href="#horarios">Ver horarios</a>
+    </div>
+    <p class="versiculo">“Todo lo puedo en Cristo que me fortalece.” Filipenses 4:13</p>
+  </div>
+</section>
+
+<!-- EVENTOS: esta sección es fija. Los eventos se editan en la lista EVENTOS del final del archivo -->
+<section id="eventos" style="padding-top:0;padding-bottom:30px">
+  <div class="wrap">
+    <h2>Eventos</h2>
+    <p class="sub">Inscríbete por WhatsApp y asegura tu lugar.</p>
+    <div class="evgrid" id="evgrid"></div>
+  </div>
+</section>
+
+<section id="quienes">
+  <div class="wrap dos">
+    <div>
+      <h2>Quiénes somos</h2>
+      <p class="sub">Somos una iglesia cristiana en Bogotá que ora, adora y sirve. Creemos que la Palabra de Dios cambia vidas y familias.</p>
+      <ul class="creemos">
+        <li>La Biblia es la Palabra de Dios.</li>
+        <li>Jesucristo es el Señor y Salvador.</li>
+        <li>La oración y el ayuno sostienen nuestra vida como iglesia.</li>
+        <li>Cada persona es bienvenida y tiene un lugar entre nosotros.</li>
+      </ul>
+    </div>
+    <!-- Cambia pastores.jpg por una foto real de los pastores -->
+    <div class="pastor glass">
+      <div class="img"><img src="pastores.jpg" alt="Pastores de la iglesia" onerror="this.parentNode.textContent='Foto de los pastores'"></div>
+      <div class="t"><h3>Pastor Wilson Zamora</h3><p>“Aquí hay un lugar para ti y para tu familia.”</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="horarios">
+  <div class="wrap">
+    <h2>Horarios de servicio</h2>
+    <p class="sub">Si es tu primera vez, el culto del domingo es el mejor día para visitarnos.</p>
+    <div class="leyenda"><span><span class="tag p">Presencial</span> en la iglesia</span><span><span class="tag v">Virtual</span> en línea</span></div>
+    <div class="dias">
+      <div class="dia dom glass"><h3>Domingo</h3>
+        <div class="fila"><span>9:30 AM<small>Culto dominical</small></span><span class="tag p">Presencial</span></div>
+      </div>
+      <div class="dia glass"><h3>Martes y jueves</h3>
+        <div class="fila"><span>6:00 AM<small>Devocional</small></span><span class="tag v">Virtual</span></div>
+        <div class="fila"><span>9:30 AM<small>Ayuno</small></span><span class="tag p">Presencial</span></div>
+        <div class="fila"><span>6:30 PM<small>Culto nocturno</small></span><span class="tag p">Presencial</span></div>
+      </div>
+      <div class="dia glass"><h3>Miércoles</h3>
+        <div class="fila"><span>6:00 AM<small>Devocional</small></span><span class="tag v">Virtual</span></div>
+        <div class="fila"><span>7:30 PM<small>Culto nocturno</small></span><span class="tag v">Virtual</span></div>
+      </div>
+      <div class="dia glass"><h3>Viernes</h3>
+        <div class="fila"><span>6:00 AM<small>Devocional</small></span><span class="tag v">Virtual</span></div>
+        <div class="fila"><span>10:00 PM<small>Vigilia</small></span><span class="tag v">Virtual</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="vivo" id="predicas" style="padding-top:0">
+  <div class="wrap"><div class="glass">
+    <h2>Mira los servicios en línea</h2>
+    <p class="sub">Conéctate a la transmisión o revisa las prédicas anteriores en YouTube.</p>
+    <a class="btn btn-oro" href="https://youtube.com/@pastorwilsonzamora-gt3oz" target="_blank" rel="noopener">Ver en vivo y prédicas</a>
+  </div></div>
+</section>
+
+<section class="oracion" id="oracion" style="padding-top:0">
+  <div class="wrap"><div class="glass">
+    <div><h2 style="margin-bottom:6px">¿Necesitas oración?</h2><p>Nuestro equipo de intercesión orará por ti y tu familia. Cuéntanos tu petición.</p></div>
+    <a class="btn btn-oro" href="https://api.whatsapp.com/send?phone=573175750655&text=Hola,%20bendiciones.%20Me%20gustar%C3%ADa%20que%20el%20ministerio%20de%20intercesi%C3%B3n%20me%20apoye%20en%20oraci%C3%B3n%20por%20este%20motivo:" target="_blank" rel="noopener">Pedir oración</a>
+  </div></div>
+</section>
+
+<section id="ubicacion" style="padding-top:0">
+  <div class="wrap">
+    <h2>Dónde estamos</h2>
+    <p class="dir">Calle 1c Sur # 8-52, Barrio Calvo Sur, Bogotá</p>
+    <div class="mapawrap glass"><iframe class="mapa" title="Mapa de la iglesia" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Calle+1c+Sur+%238-52,+Bogot%C3%A1&output=embed"></iframe></div>
+    <p style="margin-top:20px"><a class="btn btn-oro" href="https://www.google.com/maps/dir/?api=1&destination=Calle+1c+Sur+%238-52,+Bogot%C3%A1" target="_blank" rel="noopener">Cómo llegar</a></p>
+  </div>
+</section>
+
+<section id="dar" style="padding-top:0">
+  <div class="wrap">
+    <h2>Dar y ofrendar</h2>
+    <p class="sub">Tu aporte sostiene la obra y el servicio a la comunidad. Gracias por sembrar.</p>
+    <div class="dar">
+      <button class="btn btn-vidrio" onclick="document.getElementById('banco').showModal()">Cuenta bancaria</button>
+      <button class="btn btn-vidrio" onclick="document.getElementById('nequi').showModal()">Nequi</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<dialog id="banco"><h3>Banco Caja Social</h3><img src="donacion.jpeg" alt="Datos de la cuenta bancaria para donaciones" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://conquistandolasnacionesiglesia-cyber.github.io/iglesia_conquistando_las_naciones/donacion.jpeg'}"><br><button class="btn btn-oro" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+<dialog id="nequi"><h3>Número de Nequi</h3><div class="num">317 664 9820</div><button class="btn btn-oro" id="copiar">Copiar número</button><br><button class="btn btn-vidrio" onclick="this.closest('dialog').close()">Cerrar</button></dialog>
+
+<footer>
+  <div class="wrap">
+    <b>Síguenos</b>
+    <div class="redes">
+      <a href="https://www.facebook.com/share/18TDVtxyjy/" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/pastor_wilson_zamora?igsh=dmgxaXd4ejZra3pi" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@pastor_wilson_zamora?_r=1&_t=ZS-95STApeOYXk" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://youtube.com/@pastorwilsonzamora-gt3oz" target="_blank" rel="noopener">YouTube</a>
+    </div>
+    <b>Soporte de la página</b>
+    <div class="soporte">
+      <a href="https://api.whatsapp.com/send?phone=573238330541&text=Hola!%20Tengo%20un%20inconveniente%20con%20la%20aplicaci%C3%B3n%20de%20la%20iglesia..." target="_blank" rel="noopener">Reportar una falla</a>
+      <a href="https://api.whatsapp.com/send?phone=573238330541&text=Hola!%20Me%20gustar%C3%ADa%20sugerir%20esta%20mejora%20para%20la%20aplicaci%C3%B3n..." target="_blank" rel="noopener">Enviar una sugerencia</a>
+    </div>
+    <p>© Iglesia Conquistando las Naciones</p>
+  </div>
+</footer>
+
+<a class="wa" href="https://api.whatsapp.com/send?phone=573175750655&text=Hola,%20bendiciones.%20Quisiera%20m%C3%A1s%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.6 1.9 1.1 1 2 1.3 2.3 1.4.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.7-.1 1.5Z"/></svg>
+</a>
+
+<script>
+/* ===== EVENTOS: agrega uno por línea. fecha en formato AAAA-MM-DD (el evento se oculta solo cuando pasa) =====
+   Ejemplo: {titulo:'Lunada Matrimonial', fecha:'2026-12-12', hora:'7:00 PM', texto:'Una noche para fortalecer tu matrimonio.'}, */
+var EVENTOS=[
+];
+var WA='https://api.whatsapp.com/send?phone=573175750655&text=';
+(function(){
+  var d=new Date(),hoy=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2);
+  var g=document.getElementById('evgrid');
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+  var lista=EVENTOS.filter(function(e){return !e.fecha||e.fecha>=hoy});
+  lista.forEach(function(e){
+    var c=el('div','ev glass');
+    var f=[];
+    if(e.fecha)f.push(new Date(e.fecha+'T00:00').toLocaleDateString('es-CO',{weekday:'long',day:'numeric',month:'long'}));
+    if(e.hora)f.push(e.hora);
+    if(f.length)c.appendChild(el('div','fecha',f.join(' · ')));
+    c.appendChild(el('h3','',e.titulo));
+    if(e.texto)c.appendChild(el('p','',e.texto));
+    var a=el('a','btn btn-oro','Inscribirme');
+    a.href=WA+encodeURIComponent('Hola! Bendiciones. Deseo inscribirme al evento: '+e.titulo);
+    a.target='_blank';a.rel='noopener';c.appendChild(a);g.appendChild(c);
+  });
+  if(!lista.length){
+    var v=el('div','vacio glass'),t=el('div');
+    t.appendChild(el('h3','','Pronto anunciaremos el próximo evento'));
+    t.appendChild(el('p','','Escríbenos y te avisamos primero cuando abramos las inscripciones.'));
+    var a=el('a','btn btn-oro','Quiero enterarme');
+    a.href=WA+encodeURIComponent('Hola! Bendiciones. Quiero estar al tanto de los próximos eventos.');
+    a.target='_blank';a.rel='noopener';v.appendChild(t);v.appendChild(a);g.appendChild(v);
+  }
+})();
+(function(){
+  var bar=document.querySelector('.bar'),tabs=[].slice.call(bar.querySelectorAll('a')),
+      secs=tabs.map(function(t){return document.querySelector(t.getAttribute('href'))}),
+      lock=false,t0,tick=false,cur=-1,arr=false;
+  function marcar(k){tabs.forEach(function(t,i){t.classList.toggle('on',i===k)})}
+  function fijar(k){
+    bar.style.setProperty('--x',tabs[k].offsetLeft+'px');
+    bar.style.setProperty('--w',tabs[k].offsetWidth+'px');
+  }
+  function poner(k){if(k===cur)return;cur=k;marcar(k);fijar(k)}
+  function act(){
+    tick=false;if(arr)return;
+    var y=window.innerHeight*0.4,k=0,mejor=-1e9;
+    secs.forEach(function(e,i){if(!e)return;var top=e.getBoundingClientRect().top;if(top<=y&&top>mejor){mejor=top;k=i}});
+    if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)k=secs.length-1;
+    poner(k);
+  }
+  /* burbuja que sigue al dedo y difumina las pestañas que va cruzando */
+  function mover(px){
+    var r=bar.getBoundingClientRect(),lw=tabs[0].offsetWidth+24,
+        x=Math.max(-4,Math.min(r.width-lw+4,px-r.left-lw/2)),cx=x+lw/2,best=0,bd=1e9;
+    bar.style.setProperty('--x',x+'px');bar.style.setProperty('--w',lw+'px');
+    tabs.forEach(function(t,i){
+      var d=Math.abs(cx-(t.offsetLeft+t.offsetWidth/2)),n=d/t.offsetWidth;
+      if(d<bd){bd=d;best=i}
+      t.style.filter=n<1?'blur('+(Math.sin(Math.PI*n)*2.4).toFixed(2)+'px)':'none';
+    });
+    marcar(best);return best;
+  }
+  function soltar(e,ir){
+    if(!arr)return;arr=false;
+    var k=mover(e.clientX);
+    tabs.forEach(function(t){t.style.filter=''});
+    bar.classList.remove('arr');
+    cur=k;marcar(k);fijar(k);
+    if(ir){
+      lock=true;clearTimeout(t0);t0=setTimeout(function(){lock=false;act()},500);
+      secs[k].scrollIntoView({behavior:'smooth',block:'start'});
+    }
+  }
+  bar.addEventListener('pointerdown',function(e){
+    if(e.button>0)return;
+    arr=true;bar.classList.add('arr');
+    try{bar.setPointerCapture(e.pointerId)}catch(_){}
+    mover(e.clientX);e.preventDefault();
+  });
+  bar.addEventListener('pointermove',function(e){if(arr)mover(e.clientX)});
+  bar.addEventListener('pointerup',function(e){soltar(e,true)});
+  bar.addEventListener('pointercancel',function(e){soltar(e,false)});
+  bar.addEventListener('click',function(e){
+    if(e.detail===0){var a=e.target.closest('a');if(a)poner(tabs.indexOf(a));return}
+    e.preventDefault();
+  });
+  window.addEventListener('scroll',function(){
+    if(arr)return;
+    if(lock){clearTimeout(t0);t0=setTimeout(function(){lock=false;act()},180);return}
+    if(!tick){tick=true;requestAnimationFrame(act)}
+  },{passive:true});
+  function reajustar(){if(!arr&&cur>=0)fijar(cur)}
+  window.addEventListener('resize',reajustar);
+  window.addEventListener('load',reajustar);
+  act();
+})();
+document.getElementById('copiar').addEventListener('click',function(){
+  var b=this;
+  try{navigator.clipboard.writeText('3176649820').then(function(){b.textContent='Número copiado'})}
+  catch(e){b.textContent='317 664 9820'}
+});
+</script>
+</body>
+</html>
