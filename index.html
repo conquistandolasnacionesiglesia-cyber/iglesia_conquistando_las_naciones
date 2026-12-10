@@ -140,9 +140,23 @@ footer a{color:#fff;text-underline-offset:4px}
 .mapawrap{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(20,38,74,.7)}
 .btn-vidrio{-webkit-backdrop-filter:none;backdrop-filter:none}
 }
+
+/* animación de entrada: se quita sola a los 2 segundos */
+.intro{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;padding:20px;text-align:center;background:var(--noche);animation:intro-sale .7s ease 1.5s forwards}
+.intro .circulo{width:140px;height:140px;border-radius:50%;overflow:hidden;background:#fff;border:2px solid rgba(224,185,95,.75);animation:intro-entra .9s ease both}
+.intro img{display:block;width:100%;height:100%;object-fit:cover;transform:scale(.84)}
+.intro p{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.7rem;font-weight:600;line-height:1.2;color:var(--oro2);animation:intro-entra .9s ease .3s both}
+@keyframes intro-entra{from{opacity:0;transform:scale(.92)}to{opacity:1;transform:none}}
+@keyframes intro-sale{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.intro{display:none}}
 </style>
 </head>
 <body>
+
+<div class="intro" aria-hidden="true">
+  <div class="circulo"><img src="logo.jpg" alt=""></div>
+  <p>Conquistando las Naciones</p>
+</div>
 
 <div class="borde sup" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
 <div class="borde inf" aria-hidden="true"><i></i><i></i></div>
